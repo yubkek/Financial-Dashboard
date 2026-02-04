@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Set Initial Balance</title>
+    {% load static %}
+    <link rel="stylesheet" type="text/css" href="{% static 'style.css' %}">
+</head>
+<body>
+    <div style="text-align: center; padding: 5vh;">
+        <h1>Set Your Initial Balance</h1>
+        <form method="POST" style="max-width: 400px; margin: 0 auto;">
+            {% csrf_token %}
+            {{ form.as_p }}
+            <button type="submit" style="padding: 10px 20px; font-size: 16px;">Set Balance</button>
+        </form>
+    </div>
+</body>
+</html>
